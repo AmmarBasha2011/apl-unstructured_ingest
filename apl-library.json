@@ -1,20 +1,20 @@
 {
-  "name": "unstructured_ingest",
-  "package": "unstructured_ingest",
-  "version": "1.0.0",
-  "title": "مكتبة unstructured_ingest — مكتبة unstructured_ingest للغة APL للغة APL",
-  "description": "مكتبة unstructured_ingest للغة APL. كلمات عربية للغة APL تلف حزمة unstructured_ingest.",
-  "entry": "unstructured_ingest_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "unstructured_ingest"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "unstructured_ingest"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-unstructured_ingest"
+ "name": "unstructured_ingest",
+ "package": "unstructured_ingest",
+ "version": "1.0.0",
+ "title": "مكتبة unstructured_ingest للغة APL",
+ "description": "مكتبة unstructured_ingest للغة APL. كلمات عربية للغة APL تلف حزمة unstructured_ingest.",
+ "entry": "unstructured_ingest_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "unstructured_ingest"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "unstructured_ingest"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-unstructured_ingest"
 }
