@@ -3,7 +3,7 @@
  "package": "unstructured_ingest",
  "version": "1.0.0",
  "title": "مكتبة unstructured_ingest للغة APL",
- "description": "مكتبة unstructured_ingest للغة APL. كلمات عربية للغة APL تلف حزمة unstructured_ingest.",
+ "description": "خط تجهيز بيانات للمستندات قبل البحث بأسماء عربية: التقسيم والمصادر.",
  "entry": "unstructured_ingest_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
